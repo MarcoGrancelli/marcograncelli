@@ -5,10 +5,10 @@
    - Las estadísticas (Umami) van aparte, en el <head>: no usan cookies y no dependen de esto.
    Para cambiar el pixel: PIXELES. La elección se guarda con el nombre CLAVE. */
 (function () {
-  var PIXELES = ['1781858836448711',             // pixel «Sitio Tikismikis», propio del sitio, en la empresa Tikismikis
-                 '1483054440455392'];            // pixel del sitio de Marco solista (el mismo de coplario.com): cruza los públicos
-  var CLAVE = 'tikismikis:cookies2';             // localStorage: "si" / "no"
-  var CLAVE_ANTERIOR = 'tikismikis:cookies';     // elección de cuando había un solo pixel (hasta el 26/11/2026)
+  var PIXELES = ['1483054440455392',             // pixel «Coplario» de la cuenta personal, compartido con coplario.com
+                 '1781858836448711'];            // pixel «Sitio Tikismikis» (empresa Tikismikis): cruce de públicos entre los dos proyectos
+  var CLAVE = 'marcograncelli:cookies2';         // localStorage: "si" / "no"
+  var CLAVE_ANTERIOR = 'marcograncelli:cookies'; // elección de cuando había un solo pixel (hasta el 26/11/2026)
   var PRIVACIDAD = 'privacidad.html';
   var TXT = {
     es: { aviso: 'Este sitio utiliza cookies de terceros para personalizar contenidos.', mas: 'Más información', no: 'Rechazar', si: 'Aceptar',
