@@ -658,6 +658,9 @@ var TEXTOS = {
   try { guardado = localStorage.getItem('idioma'); } catch (e) {}
   var nav = (navigator.language || 'es').slice(0, 2).toLowerCase();
   var inicial = guardado || (nav === 'es' || nav === 'fr' ? nav : (nav === 'ca' || nav === 'gl' ? 'es' : 'en'));
+  /* un enlace puede pedir el idioma (…/?lang=fr), por ejemplo desde un mail en francés */
+  var pedido = (/[?&]lang=(es|fr|en)(&|$)/.exec(location.search) || [])[1];
+  if (pedido) inicial = pedido;
   if (inicial !== 'es') poner(inicial);
 
   /* videos: se ve la imagen y recién al tocar se carga YouTube */
