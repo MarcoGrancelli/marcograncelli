@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Ateliers de musiques traditionnelles sud-américaines · Marco Grancelli</title>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,800;1,400&family=Alegreya+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--cal:#f5eee1;--piedra:#e8dcc6;--tierra:#2b1c12;--barro:#9c3b1f;--ocre:#e5a11c;--suave:#6b5646;--papel:#fffaf0;
+--ui:"Alegreya Sans","Segoe UI",system-ui,sans-serif;--verso:"Alegreya","Palatino Linotype",Georgia,serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--cal);color:var(--tierra);font:16px/1.55 var(--ui)}
+html[lang=fr] [data-l]:not([data-l=fr]),html[lang=es] [data-l]:not([data-l=es]),html[lang=en] [data-l]:not([data-l=en]){display:none}
+img{display:block;max-width:100%;height:auto}
+figure{margin:0}
+figcaption{font-size:13px;line-height:1.35;color:var(--suave);margin-top:5px}
+a{color:var(--barro);text-underline-offset:3px}
+.ancho{max-width:1020px;margin:0 auto;padding:0 20px}
+p{margin:0 0 10px}
+h1{font:800 clamp(38px,4.6vw,54px)/1 var(--verso);margin:0 0 10px}
+h2{font:800 28px/1.15 var(--verso);margin:0 0 16px}
+h3{font:800 21px/1.2 var(--verso);margin:0 0 6px;color:var(--barro)}
+section{padding:32px 0}
+nav{display:flex;justify-content:space-between;align-items:center;padding-top:6px;padding-bottom:6px}
+nav b{font:500 17px var(--verso)}
+nav button{font:700 13px var(--ui);background:none;border:0;border-bottom:2px solid transparent;color:var(--suave);min-width:40px;min-height:40px;cursor:pointer}
+nav button[aria-pressed=true]{color:var(--tierra);border-color:var(--barro)}
+.boton{display:inline-block;background:var(--barro);color:#fff;font-weight:700;text-decoration:none;border-radius:99px;padding:10px 22px}
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:30px;align-items:center;padding-bottom:28px}
+.hero img{width:100%;border-radius:4px}
+.bajada{font:italic 400 21px/1.3 var(--verso);color:var(--barro)}
+.oscura{background:var(--tierra);color:var(--cal)}
+.pasos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;list-style:none;margin:0;padding:0;counter-reset:p}
+.pasos li{counter-increment:p;border-top:2px solid var(--ocre);padding-top:10px;color:#e9dcc6;font-size:15px}
+.pasos b{display:block;font:800 19px/1.2 var(--verso);color:var(--ocre);margin-bottom:6px}
+.pasos b::before{content:counter(p) ". "}
+.taller{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:30px;align-items:center;padding:22px 0;border-top:2px solid var(--barro)}
+.taller img{width:100%;border-radius:4px}
+.taller.inv>.texto{order:2}
+.dato{font-size:14px;color:var(--suave);margin:0}
+.busca{margin:0 0 10px;padding-left:18px}
+.busca li{margin-bottom:3px}
+.busca li::marker{color:var(--barro)}
+.caja img{max-width:290px;margin:0 auto}
+.caja figcaption{text-align:center}
+.partitura{background:var(--papel);border-radius:6px;padding:14px}
+.partitura img{border-radius:0}
+.formatos{background:var(--piedra)}
+.formatos ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 28px}
+.formatos li{border-top:1px solid #bda781;padding-top:10px}
+.formatos li h3{font-size:19px}
+.formatos li p{margin:0;font-size:15px}
+.coplario .rejilla{display:grid;grid-template-columns:minmax(0,1fr) 250px minmax(0,300px);gap:30px;align-items:center}
+.coplario h2{font-size:34px;margin-bottom:8px}
+.cifras{display:flex;gap:28px;margin:12px 0 14px;padding:0;list-style:none}
+.cifras b{display:block;font:800 28px/1 var(--verso);color:var(--barro)}
+.cifras b span{font:inherit;color:inherit}
+.cifras>li>span{font-size:14px;color:var(--suave)}
+.pantalla{border:7px solid var(--tierra);border-radius:26px;overflow:hidden;background:var(--cal);font-size:11px;line-height:1.4;box-shadow:0 10px 26px rgba(43,28,18,.2)}
+.pantalla .cab{background:#2f2016;color:#f6ecd8;padding:10px 12px}
+.pantalla .cab b{display:block;font:800 17px var(--verso)}
+.pantalla .cab em{color:var(--ocre);font:italic 11px var(--verso)}
+.pantalla .busca{background:var(--papel);color:var(--suave);border-radius:7px;padding:7px 9px;margin-top:7px}
+.pantalla .cuenta{font:800 14px var(--verso);padding:9px 12px 0}
+.pantalla .ficha{background:var(--papel);border-radius:9px;margin:8px 10px 12px;padding:10px}
+.pantalla .ficha q{display:block;font:400 13px/1.5 var(--verso);quotes:none}
+.pantalla .ficha small{display:block;font:italic 10px var(--verso);color:var(--suave);margin:6px 0}
+.pantalla .ficha span.ac{display:block;color:var(--barro);border-top:1px solid #e3d5ba;padding-top:6px}
+.copla{background:var(--papel);border-radius:6px;padding:20px 22px;box-shadow:0 8px 24px rgba(43,28,18,.1)}
+.copla blockquote{margin:0 0 12px;font:400 22px/1.45 var(--verso)}
+.copla .trad{font:italic 400 15px/1.4 var(--verso);color:var(--suave)}
+.quien{display:grid;grid-template-columns:200px minmax(0,1fr);gap:28px;align-items:start}
+.quien>img{width:100%;border-radius:4px}
+.fotos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:16px}
+.fotos img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:top;border-radius:3px}
+.escena{background:var(--tierra);color:var(--cal)}
+.escena a{color:var(--ocre)}
+.escena figcaption{color:#cdb99b}
+.escena .intro{max-width:720px;font:400 19px/1.55 var(--verso)}
+.videos,.grupo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:18px}
+.video a{display:block;position:relative;aspect-ratio:16/9;background:#000;border-radius:4px;overflow:hidden}
+.video img{width:100%;height:100%;object-fit:cover}
+.video i{position:absolute;left:50%;top:50%;width:58px;height:58px;margin:-29px 0 0 -29px;border-radius:50%;background:var(--barro)}
+.video i::after{content:"";position:absolute;left:23px;top:18px;border:11px solid transparent;border-left:17px solid #fff;border-right:0}
+.grupo img{width:100%;aspect-ratio:1;object-fit:cover;object-position:top;border-radius:4px}
+.fin{background:var(--barro);color:#fff;padding:26px 0}
+.fin .ancho{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}
+.fin h2,.fin p{margin:0}
+.fin .boton{background:#fff;color:var(--barro)}
+.boceto{font-size:13px;text-align:center;padding:6px;color:var(--suave)}
+@media(max-width:860px){.coplario .rejilla{grid-template-columns:minmax(0,1fr)}.pantalla{width:250px;margin:0 auto}}
+@media(max-width:760px){
+.ancho{padding:0 16px}
+section{padding:24px 0}
+.hero{grid-template-columns:minmax(0,1fr);gap:12px;padding-bottom:20px}
+.hero img{order:-1}
+.pasos{grid-template-columns:minmax(0,1fr);gap:14px}
+.taller{grid-template-columns:minmax(0,1fr);gap:14px}
+.taller.inv>.texto{order:0}
+.formatos ul{grid-template-columns:minmax(0,1fr);gap:12px}
+.quien{grid-template-columns:96px minmax(0,1fr);gap:8px 14px}
+.quien>div{display:contents}
+.quien h2{align-self:center;margin:0;grid-column:2;grid-row:1}
+.quien .texto,.quien .fotos{grid-column:1/-1}
+.fotos{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:6px}
+.videos{grid-template-columns:minmax(0,1fr)}
+.grupo{gap:8px}
+.formatos ul{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 16px}
+}
+.formatos ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:760px){.formatos ul{grid-template-columns:minmax(0,1fr)}}
+.rubro{font:700 13px/1.3 var(--ui);letter-spacing:.06em;text-transform:uppercase;color:var(--suave);margin:0 0 8px}
+.hero h1{font-size:clamp(30px,3.9vw,42px);white-space:nowrap;margin-bottom:14px}
+@media(max-width:760px){.hero h1{font-size:clamp(27px,8.4vw,42px)}}
+.palabra{border-top:6px solid var(--barro)}
+.taller.suelto{border-top:0;padding:0}
+.pasos+*,section.oscura+section{padding-top:14px}
+section.oscura+section .taller:first-of-type{border-top:0}
+.conjunto>img{border-radius:4px 4px 0 0}
+.pentagrama{background:var(--papel);border-radius:0 0 4px 4px;padding:8px 12px}
+.taller .pentagrama img{width:100%;border-radius:0}
+.taller.ancho-total{grid-template-columns:minmax(0,1fr);gap:16px}
+.taller.ancho-total>.texto{max-width:760px}
+.pentagrama .corta{display:none}
+.taller .pentagrama .larga{max-width:760px;margin:0 auto}
+.taller.voces{display:block;text-align:center;padding-bottom:4px}
+.taller.voces p{max-width:680px;margin:0 auto}
+@media(max-width:760px){.pentagrama .larga{display:none}.taller .pentagrama .corta{display:block}.taller .pentagrama .corta+.corta{width:84%}}
+.suelta{margin:18px auto 0;font:400 21px/1.45 var(--verso)}
+.suelta small{display:block;font:italic 400 14px/1.4 var(--verso);color:var(--suave);max-width:420px;margin:8px auto 0}
+.suelta cite{display:block;font:italic 400 13px var(--verso);color:var(--suave);margin-top:6px}
+.conjunto .ata{font-size:13px;line-height:1.35;color:var(--suave);margin:5px 0 12px}
+.conjunto>img{border-radius:4px}
+.pentagrama{border-radius:4px}
+</style>
+</head>
+<body>
+<nav class="ancho"><b>Marco Grancelli</b><div><button type="button" data-i="fr">FR</button><button type="button" data-i="es">ES</button><button type="button" data-i="en">EN</button></div></nav>
+<main>
+<header class="ancho hero">
+<div>
+<p class="rubro"><span data-l="fr">Ateliers de musiques traditionnelles sud-américaines</span><span data-l="es">Talleres de músicas folclóricas sudamericanas</span><span data-l="en">Workshops in South American folk music</span></p>
+<h1><span data-l="fr">Entrez dans la ronde</span><span data-l="es">Vengan a la ronda</span><span data-l="en">Join the circle</span></h1>
+<p data-l="fr">Dans les musiques traditionnelles, celles et ceux qui chantent, jouent et dansent dialoguent au sein d’une tradition qui a ses propres codes. Dans mes ateliers, nous apprenons à les reconnaître et à les manier avec aisance, pour avoir toujours plus de ressources pour communiquer avec les autres participants du jeu.</p><p data-l="es">En la práctica folclórica, quienes cantan, tocan y bailan dialogan entre sí dentro de una tradición con sus propios códigos. En mis talleres aprendemos a reconocerlos y a manejarlos con soltura, para tener cada vez más recursos con los que comunicarnos con los demás participantes del juego.</p><p data-l="en">In folk practice, those who sing, play and dance are in dialogue within a tradition with its own codes. In my workshops we learn to recognise and handle them with ease, so as to have ever more means of communicating with the others who share the game.</p>
+<p style="margin:14px 0 0"><a class="boton" href="mailto:info@marcograncelli.com"><span data-l="fr">M’écrire</span><span data-l="es">Escribirme</span><span data-l="en">Write to me</span></a></p>
+</div>
+<img src="fotos/ateliers/atelier-01.jpg" alt="Un atelier en ronde, à Lacaze">
+</header>
+
+<section class="oscura"><div class="ancho">
+<h2><span data-l="fr">Les ateliers de musique : notre façon de travailler</span><span data-l="es">Talleres de música: cómo trabajamos</span><span data-l="en">Music workshops: how we work</span></h2>
+<ol class="pasos">
+<li><b><span data-l="fr">Écouter</span><span data-l="es">Escuchar</span><span data-l="en">Listen</span></b><span data-l="fr">Nous commençons par écouter la musique, attentifs aux traits qui définissent chaque style : la forme, le rythme, ce que disent les paroles et les tournures mélodiques et harmoniques qui reviennent.</span><span data-l="es">Empezamos por escuchar la música, atentos a los rasgos que definen cada estilo: la forma, el ritmo, lo que dice la letra y los giros melódicos y armónicos que se repiten.</span><span data-l="en">We start by listening to the music, attentive to the features that define each style: form, rhythm, what the lyrics say and the melodic and harmonic turns that keep coming back.</span></li>
+<li><b><span data-l="fr">Habiter le rythme</span><span data-l="es">Habitar el ritmo</span><span data-l="en">Live the rhythm</span></b><span data-l="fr">Dans ces musiques, il est essentiel que le rythme passe par le corps. Nous prenons le temps de sentir la pulsation et la clave, et d’apprendre à bouger dans la cadence qu’elles proposent.</span><span data-l="es">En estas músicas es fundamental que el ritmo pase por el cuerpo. Nos tomamos el tiempo de sentir el pulso y la clave, y de movernos dentro de la cadencia que proponen.</span><span data-l="en">In this music it is essential for the rhythm to go through the body. We take the time to feel the pulse and the clave, and to move within the cadence they offer.</span></li>
+<li><b><span data-l="fr">Jouer ensemble</span><span data-l="es">Hacer música juntos</span><span data-l="en">Make music together</span></b><span data-l="fr">La chanson se construit alors à plusieurs : nous nous répartissons les voix et les instruments, et la pratique devient l’occasion de mettre en jeu les codes propres au style.</span><span data-l="es">La canción se construye entonces entre todos: repartimos voces e instrumentos y hacemos de la práctica una ocasión para poner en juego los códigos propios del estilo.</span><span data-l="en">The song is then built together: we share out voices and instruments, and practice becomes the chance to put the codes of the style into play.</span></li>
+<li><b><span data-l="fr">Découvrir son histoire</span><span data-l="es">Conocer su historia</span><span data-l="en">Discover its story</span></b><span data-l="fr">Chaque chanson porte en elle un lieu, une époque et une manière de vivre. La rencontre s’achève par un moment ouvert à vos questions, avec des disques, des documentaires et des notes pour prolonger la découverte.</span><span data-l="es">Cada canción trae consigo un lugar, una época y una manera de vivir. El encuentro termina con un espacio abierto a las preguntas del grupo, y comparto discos, documentales y apuntes para quienes quieran seguir explorando.</span><span data-l="en">Every song carries a place, a time and a way of life. We end with room for the group’s questions, and I share records, documentaries and notes for anyone who wants to keep exploring.</span></li>
+</ol>
+</div></section>
+
+<section><div class="ancho">
+<article class="taller">
+<div class="texto"><h3><span data-l="fr">Traditions argentines : la zamba et la famille de la chacarera</span><span data-l="es">Folclore argentino: la zamba y la familia de la chacarera</span><span data-l="en">Argentine folk: the zamba and the chacarera family</span></h3>
+<p data-l="fr">La chacarera appartient à une famille de danses argentines, aux côtés du gato, de l’escondido ou du bailecito, entre autres : elles partagent le même élan et se distinguent par leur forme et leur chorégraphie. La zamba, portée par une autre cadence, se danse avec un foulard et ouvre un tout autre climat. L’atelier parcourt ces deux univers : reconnaître chaque danse, la chanter, l’accompagner et la danser, jusqu’à ce que musique et mouvement se portent l’un l’autre.</p><p data-l="es">La chacarera pertenece a una familia de danzas argentinas, junto al gato, el escondido o el bailecito, entre otras: comparten el mismo impulso y se distinguen por su forma y su coreografía. La zamba, con otra cadencia, se baila con pañuelo y abre un clima muy distinto. El taller recorre esos dos mundos: reconocer cada danza, cantarla, acompañarla y bailarla, hasta que la música y el movimiento se sostienen mutuamente.</p><p data-l="en">The chacarera belongs to a family of Argentine dances, alongside the gato, escondido or bailecito, among others: they share the same drive and differ in form and choreography. The zamba, with a different cadence, is danced with a handkerchief and opens a very different mood. The workshop explores both worlds: recognising each dance, singing, accompanying and dancing it, until music and movement carry each other.</p>
+<p class="dato"><span data-l="fr">De deux heures à un week-end · Tous niveaux</span><span data-l="es">Desde dos horas hasta un fin de semana · Todos los niveles</span><span data-l="en">From two hours to a weekend · All levels</span></p></div>
+<figure><img src="fotos/ateliers/atelier-02.jpg" alt="Chacarera simple : les huit figures"><figcaption><span data-l="fr">La chacarera simple, figure par figure (en espagnol)</span><span data-l="es">La chacarera simple, figura por figura</span><span data-l="en">The chacarera, figure by figure (in Spanish)</span></figcaption></figure>
+</article>
+
+
+
+<article class="taller ancho-total">
+<div class="texto"><h3><span data-l="fr">L’ensemble</span><span data-l="es">El ensamble</span><span data-l="en">The ensemble</span></h3>
+<p data-l="fr">Un groupe régulier pour apprendre et pratiquer collectivement le langage de différents styles sud-américains. Comme dans un petit orchestre, nous constituons peu à peu un répertoire qui est autant d’occasions d’enrichir nos moyens de dialoguer dans ces musiques.</p><p data-l="es">Un grupo estable para aprender y practicar de manera colectiva el lenguaje de distintos estilos sudamericanos. Como en una pequeña orquesta, vamos incorporando un repertorio que nos sirve de excusa para ampliar nuestros recursos a la hora de dialogar en estas músicas.</p><p data-l="en">A standing group for learning and practising together the language of various South American styles. As in a small orchestra, we gradually take on a repertoire that gives us a reason to widen our means of dialogue in this music.</p>
+<p class="dato"><span data-l="fr">À l’année ou par cycles · Voix et instruments</span><span data-l="es">Anual o por ciclos · Voces e instrumentos</span><span data-l="en">All year or in series · Voices and instruments</span></p></div>
+<figure class="conjunto"><img src="fotos/ateliers/atelier-03.webp" alt="Un ensemble en concert : voix, guitares, percussions, violon, accordéon et clavier"><p class="ata"><span data-l="fr">L’ensemble de musique sud-américaine que je dirige à l’association ATA, à Albi, depuis 2022.</span><span data-l="es">El ensamble de música sudamericana que llevo adelante en la asociación ATA, en Albi, desde 2022.</span><span data-l="en">The South American music ensemble I have led at the ATA association in Albi since 2022.</span></p><div class="pentagrama"><img class="larga" src="fotos/ateliers/atelier-04.png" alt="Partition à deux voix : Pobre mi negra"><img class="corta" src="fotos/ateliers/atelier-05.png" alt="Pobre mi negra, 1"><img class="corta" src="fotos/ateliers/atelier-06.png" alt="Pobre mi negra, 2"></div><figcaption><span data-l="fr">« Pobre mi negra », vidala traditionnelle à deux voix</span><span data-l="es">«Pobre mi negra», vidala tradicional a dos voces</span><span data-l="en">“Pobre mi negra”, traditional vidala in two parts</span></figcaption></figure>
+</article>
+<article class="taller voces">
+<h3><span data-l="fr">Chant à deux voix : la vidala</span><span data-l="es">Canto a dos voces: la vidala</span><span data-l="en">Singing in two parts: the vidala</span></h3>
+<p data-l="fr">Chantons des vidalas en ronde, chaque mélodie avec sa seconde voix, chaque copla au battement de la caja. Découvrons comment les deux lignes mélodiques cohabitent et les possibilités de jeu qu’offre l’immense monde de la copla.</p><p data-l="es">Cantemos vidalas en ronda, cada melodía con su segunda voz, cada copla al latido de la caja. Aprendamos cómo conviven ambas líneas melódicas y las posibilidades de juego que trae el enorme mundo de la copla.</p><p data-l="en">Let’s sing vidalas in a circle, each melody with its second voice, each copla to the beat of the caja. Let’s learn how the two melodic lines live together, and the room for play that the vast world of the copla brings.</p>
+<blockquote class="suelta"><span lang="es">Buena copla es la que deja<br>al que la canta o la escucha<br>en el corazón consuelo<br>y en los labios amargura.</span><small data-l="fr">Une bonne copla laisse, à qui la chante ou l’écoute, de la consolation au cœur et de l’amertume aux lèvres.</small><small data-l="en">A good copla leaves whoever sings or hears it with comfort in the heart and bitterness on the lips.</small><cite>Manuel del Palacio</cite></blockquote>
+</article>
+</div></section>
+
+<section class="palabra"><div class="ancho">
+<article class="taller inv suelto">
+<div class="texto"><h2><span data-l="fr">Des coplas pour la vie de tous les jours</span><span data-l="es">Coplas para la vida cotidiana</span><span data-l="en">Coplas for everyday life</span></h2>
+<p data-l="fr">La copla accompagne la vie des gens depuis des siècles, et cet atelier propose de lui redonner une place dans la nôtre : un anniversaire, un départ, un toast, un voyage, une naissance.</p><p data-l="es">La copla acompaña la vida de la gente desde hace siglos, y este taller propone devolverle un lugar en la nuestra: en un cumpleaños, una despedida, un brindis, un viaje o un nacimiento.</p><p data-l="en">The copla has kept people company for centuries, and this workshop gives it a place in our lives again: at a birthday, a farewell, a toast, a journey or a birth.</p>
+<p data-l="fr">Nous cherchons les coplas traditionnelles qui disent ce que nous voulons exprimer, nous étudions leur structure pour les adapter ou en créer de nouvelles, et nous travaillons la métaphore afin que chaque message soit juste. Chacun les chante selon la tradition musicale qu’il connaît ou préfère, et le groupe se constitue peu à peu un répertoire pour ses rites et ses moments du quotidien. Il ne s’agit pas d’écrire pour la scène ni en vers libres : la poésie sert ici à parler à ceux qui nous sont proches.</p><p data-l="es">Buscamos coplas tradicionales que digan lo que queremos expresar, estudiamos su estructura para adaptarlas o crear las propias y ejercitamos la metáfora, para que cada mensaje resulte preciso y oportuno. Cada participante las canta según la tradición musical que conozca o prefiera, y el grupo va reuniendo un repertorio para sus ritos y momentos cotidianos. No se trata de escribir para el escenario ni en verso libre: aquí la poesía sirve para comunicarnos con quienes tenemos cerca.</p><p data-l="en">We look for traditional coplas that say what we mean, study their structure to adapt them or write our own, and practise metaphor so that each message is apt. Everyone sings them in whatever musical tradition they know or prefer, and the group gradually gathers a repertoire for its rituals and everyday moments. This is not writing for the stage or free verse: here poetry is for speaking to those close to us.</p>
+<p class="dato"><span data-l="fr">Une heure et demie · Petits groupes · En présentiel ou en ligne</span><span data-l="es">Una hora y media · Grupos reducidos · Presencial u online</span><span data-l="en">An hour and a half · Small groups · In person or online</span></p></div>
+<figure class="caja"><img src="fotos/ateliers/atelier-07.webp" alt="Taller de coplas, en lettres découpées, avec un maté"></figure>
+</article>
+</div></section>
+
+<section class="formatos"><div class="ancho">
+<h2><span data-l="fr">Comment travailler ensemble</span><span data-l="es">Cómo trabajar juntos</span><span data-l="en">Ways to work together</span></h2>
+<ul>
+<li><h3><span data-l="fr">Cours particuliers</span><span data-l="es">Clases particulares</span><span data-l="en">Private lessons</span></h3><p data-l="fr">Guitare, chant à deux voix et formation de l’oreille, ou l’étude des genres traditionnels sud-américains sous l’angle de l’arrangement et de la composition.</p><p data-l="es">Guitarra, canto a dos voces y audioperceptiva, o el estudio de los géneros tradicionales sudamericanos desde el arreglo y la composición.</p><p data-l="en">Guitar, two-part singing and ear training, or the study of South American traditional genres through arranging and composition.</p></li>
+<li><h3><span data-l="fr">Pour les groupes et les structures</span><span data-l="es">Para grupos e instituciones</span><span data-l="en">For groups and organisations</span></h3><p data-l="fr">Les ateliers peuvent prendre la forme d’un après-midi ou d’un week-end, d’une masterclass dans une école de musique, ou d’un travail suivi, comme un projet scolaire ou un atelier à l’année.</p><p data-l="es">Los talleres pueden tomar la forma de una tarde o un fin de semana, de una masterclass en una escuela de música o de un trabajo sostenido, como un proyecto escolar o un taller anual.</p><p data-l="en">Workshops can take an afternoon or a weekend, a masterclass at a music school, or sustained work such as a school project or a year-long group.</p></li>
+</ul>
+</div></section>
+
+<section class="coplario"><div class="ancho rejilla">
+<div>
+<h2>Coplario</h2>
+<p data-l="fr">S’imprégner d’une tradition, c’est trouver un soutien pour sa propre expression : la copla est un héritage qui nous aide à donner forme à ce que nous ressentons, avec l’expérience de tant d’autres qui ont parcouru les mêmes sentiers. C’est dans cet esprit que j’ai créé Coplario, un outil en ligne où l’on explore les coplas par mot, rime, pays ou thème, où l’on retrouve chacune à la page de son livre et où beaucoup peuvent aussi s’écouter.</p><p data-l="es">Empaparse de una tradición es encontrar sostén para la propia expresión: la copla es una herencia que nos ayuda a dar forma a nuestro sentir, con la experiencia de tantos otros que anduvieron los mismos senderos. Con ese espíritu creé el Coplario, una herramienta en línea para recorrer las coplas por palabra, rima, país o tema, volver a cada una en la página de su libro y, en muchos casos, también escucharla.</p><p data-l="en">To steep yourself in a tradition is to find support for your own expression: the copla is an inheritance that helps us give shape to what we feel, with the experience of so many others who walked the same paths. In that spirit I built Coplario, an online tool for exploring coplas by word, rhyme, country or theme, finding each one on the page of its book and, in many cases, hearing it too.</p>
+<ul class="cifras">
+<li><b><span data-l="fr">42 000</span><span data-l="es">42.000</span><span data-l="en">42,000</span></b><span>coplas</span></li>
+<li><b>37</b><span><span data-l="fr">livres et sources</span><span data-l="es">libros y fuentes</span><span data-l="en">books and sources</span></span></li>
+</ul>
+<p style="margin:0"><a class="boton" href="https://coplario.com/" target="_blank" rel="noopener"><span data-l="fr">Ouvrir Coplario</span><span data-l="es">Abrir el Coplario</span><span data-l="en">Open Coplario</span> ↗</a></p>
+</div>
+<div class="pantalla" lang="es" aria-label="Coplario">
+<div class="cab"><b>Coplario</b><em>por Marco Grancelli</em><div class="busca">Buscar coplas por palabra</div></div>
+<div class="cuenta">42.015 coplas</div>
+<div class="ficha"><q>Ya la higuera se secó,<br>tiene la raíz de fuera;<br>mi prietita no me quiere<br>porque ando en la borrachera.</q><small>México · Cancionero folklórico de México (Tomo 2), Margit Frenk Alatorre, 1977</small><span class="ac">Ver en el libro · ♪ 9 grabaciones</span></div>
+</div>
+<figure class="copla">
+<blockquote lang="es">Cuando de mí estás ausente,<br>es tan grande mi pesar,<br>que para contar mis penas<br>faltan arenas del mar.</blockquote>
+<p class="trad" data-l="fr">Quand tu es loin de moi, ma peine est si grande que le sable de la mer ne suffirait pas à la compter.</p>
+<p class="trad" data-l="en">When you are far from me, my sorrow is so great that the sands of the sea would not be enough to count it.</p>
+<figcaption>Salta, Argentina · Juan Alfonso Carrizo, <i>Cancionero popular de Salta</i>, 1933</figcaption>
+</figure>
+</div></section>
+
+<section><div class="ancho quien">
+<img src="fotos/ateliers/atelier-08.jpg" alt="Marco Grancelli et sa guitare. Photo : Lionel Pesqué">
+<div>
+<h2><span data-l="fr">Qui anime la ronde</span><span data-l="es">Quién arma la ronda</span><span data-l="en">Who leads the circle</span></h2>
+<div class="texto">
+<p data-l="fr">Né à Buenos Aires, je joue de la guitare depuis l’âge de dix ans. Le chant, les percussions et l’étude de l’écoute musicale ont ensuite élargi ce chemin, nourri par des voyages à la rencontre de celles et ceux qui font vivre ces musiques. J’enseigne depuis 2010 et, installé à Toulouse, j’ai animé des ateliers en France, en Argentine, au Chili et en Belgique, entre autres.</p><p data-l="es">Nací en Buenos Aires y toco la guitarra desde los diez años. El canto, la percusión y el estudio de la escucha musical fueron ampliando ese camino, nutrido por viajes al encuentro de quienes mantienen vivas estas músicas. Enseño desde 2010 y, radicado en Toulouse, he dado talleres en Francia, Argentina, Chile y Bélgica, entre otros países.</p><p data-l="en">Born in Buenos Aires, I have played guitar since I was ten. Singing, percussion and the study of musical listening widened that path, fed by journeys to meet the people who keep this music alive. I have taught since 2010 and, now based in Toulouse, have led workshops in France, Argentina, Chile and Belgium, among other countries.</p>
+</div>
+<div class="fotos">
+<figure><img src="fotos/ateliers/atelier-09.jpg" alt="Guitarreada à Purmamarca"><figcaption><span data-l="fr">Guitarreada dans une épicerie-bar, Purmamarca, 2026</span><span data-l="es">Guitarreada en un almacén, Purmamarca, 2026</span><span data-l="en">Guitarreada in a village store, Purmamarca, 2026</span></figcaption></figure>
+<figure><img src="fotos/ateliers/atelier-10.jpg" alt="Sikuris à Tilcara"><figcaption><span data-l="fr">Sikuris à Tilcara, 2026</span><span data-l="es">Sikuris en Tilcara, 2026</span><span data-l="en">Sikuri pipers in Tilcara, 2026</span></figcaption></figure>
+<figure><img src="fotos/ateliers/atelier-11.jpg" alt="Danse à Frutillar"><figcaption><span data-l="fr">Journées d’échange culturel rural, Frutillar, 2025</span><span data-l="es">Jornadas de intercambio cultural rural, Frutillar, 2025</span><span data-l="en">Rural cultural exchange days, Frutillar, 2025</span></figcaption></figure>
+<figure><img src="fotos/ateliers/atelier-12.jpg" alt="Marco avec Mariana Carrizo"><figcaption><span data-l="fr">Avec la coplera Mariana Carrizo, Salta, 2026</span><span data-l="es">Con la coplera Mariana Carrizo, Salta, 2026</span><span data-l="en">With copla singer Mariana Carrizo, Salta, 2026</span></figcaption></figure>
+<figure><img src="fotos/ateliers/atelier-13.jpg" alt="Marco chez Rafael Amaranto"><figcaption><span data-l="fr">Chez le guitariste Rafael Amaranto, Lima, 2024</span><span data-l="es">En casa del guitarrista Rafael Amaranto, Lima, 2024</span><span data-l="en">With guitarist Rafael Amaranto, Lima, 2024</span></figcaption></figure>
+<figure><img src="fotos/ateliers/atelier-14.jpg" alt="Un bal de cueca"><figcaption><span data-l="fr">Bal de cueca, Valparaíso, 2025</span><span data-l="es">Baile de cueca, Valparaíso, 2025</span><span data-l="en">Cueca dance, Valparaíso, 2025</span></figcaption></figure>
+</div>
+</div>
+</div></section>
+
+<section class="escena"><div class="ancho">
+<h2><span data-l="fr">Sur scène</span><span data-l="es">En el escenario</span><span data-l="en">On stage</span></h2>
+<div class="intro">
+<p data-l="fr">La scène est l’autre moitié de ce métier. De 2016 à 2024, j’ai partagé l’aventure d’Aguamadera, qui nous a menés en 2022 jusqu’aux concerts officiels du WOMEX, le grand rendez-vous international des musiques du monde.</p><p data-l="es">El escenario es la otra mitad de este oficio. Entre 2016 y 2024 compartí la aventura de Aguamadera, que en 2022 nos llevó a los conciertos oficiales de WOMEX, la gran cita internacional de las músicas del mundo.</p><p data-l="en">The stage is the other half of this craft. From 2016 to 2024 I was part of Aguamadera, a journey that took us in 2022 to the official showcases at WOMEX, the great international gathering for world music.</p><p data-l="fr">En solo, mon album <i>Camino Trunco</i> a trouvé sa place parmi les vingt premiers des World Music Charts Europe. Avec le Trio Tikismikis, j’ai publié <i>Pedaleando Sueños</i> en 2026 et joué à Convivencia, Tangopostale et Cinélatino ; et le trio Enlaces a été finaliste du Prix des Musiques d’ICI la même année.</p><p data-l="es">Como solista, mi disco <i>Camino Trunco</i> se ha ganado un lugar entre los veinte primeros de las World Music Charts Europe. Con el Trio Tikismikis publiqué <i>Pedaleando Sueños</i> en 2026 y toqué en Convivencia, Tangopostale y Cinélatino; y con Enlaces fuimos finalistas del Prix des Musiques d’ICI ese mismo año.</p><p data-l="en">As a solo artist, my album <i>Camino Trunco</i> has earned a place in the top twenty of the World Music Charts Europe. With Trio Tikismikis I released <i>Pedaleando Sueños</i> in 2026 and played Convivencia, Tangopostale and Cinélatino; and Enlaces were finalists of the Prix des Musiques d’ICI that same year.</p>
+</div>
+<div class="videos">
+<figure class="video"><a href="https://www.youtube.com/watch?v=p4rGC4ERLRU" target="_blank" rel="noopener"><img src="fotos/ateliers/atelier-15.jpg" alt="Video"><i></i></a><figcaption>Marco Grancelli · teaser</figcaption></figure>
+<figure class="video"><a href="https://www.youtube.com/watch?v=sqgZeteeK74" target="_blank" rel="noopener"><img src="fotos/ateliers/atelier-16.jpg" alt="Video"><i></i></a><figcaption><span data-l="fr">Trio Tikismikis · teaser, en direct au festival Convivencia</span><span data-l="es">Trio Tikismikis · teaser, en vivo en el Festival Convivencia</span><span data-l="en">Trio Tikismikis · teaser, live at Convivencia festival</span></figcaption></figure>
+</div>
+<div class="grupo">
+<figure><img src="fotos/ateliers/atelier-17.jpg" alt="Trio Tikismikis"><figcaption>Trio Tikismikis</figcaption></figure>
+<figure><img src="fotos/ateliers/atelier-18.jpg" alt="Marco Grancelli"><figcaption><span data-l="fr">En solo · Photo : Lionel Pesqué</span><span data-l="es">Como solista · Foto: Lionel Pesqué</span><span data-l="en">Solo · Photo: Lionel Pesqué</span></figcaption></figure>
+</div>
+</div></section>
+</main>
+
+<footer class="fin"><div class="ancho">
+<div><h2><span data-l="fr">Et si nous formions une ronde ?</span><span data-l="es">¿Armamos una ronda?</span><span data-l="en">Shall we form a circle?</span></h2>
+<p><span data-l="fr">Dites-moi qui vous êtes, où vous êtes et ce que vous aimeriez vivre : je vous proposerai un atelier à votre mesure.</span><span data-l="es">Cuéntenme quiénes son, dónde están y qué les gustaría vivir, y les propongo un taller a su medida.</span><span data-l="en">Tell me who you are, where you are and what you would like to experience, and I will suggest a workshop to fit.</span></p></div>
+<a class="boton" href="mailto:info@marcograncelli.com">info@marcograncelli.com</a>
+</div></footer>
+
+<script>
+var botones=[].slice.call(document.querySelectorAll('nav button'));
+function poner(i){document.documentElement.lang=i;botones.forEach(function(b){b.setAttribute('aria-pressed',String(b.getAttribute('data-i')===i))})}
+botones.forEach(function(b){b.onclick=function(){poner(b.getAttribute('data-i'))}});
+poner((/[?&]lang=(es|fr|en)/.exec(location.search)||[])[1]||'fr');
+</script>
+</body>
+</html>
